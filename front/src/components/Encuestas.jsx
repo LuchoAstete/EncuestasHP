@@ -44,7 +44,7 @@ export default function Encuestas({ cdSucursal }) {
         encuestas.map((item) => (
           <button
             key={item.cdEncuesta}
-            className="encuesta-button"
+            className="btn"
             onClick={() => abrirEncuesta(item.cdEncuestaSucursal)}
           >
             {item.dsEncuesta}

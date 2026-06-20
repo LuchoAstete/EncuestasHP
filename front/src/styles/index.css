@@ -44,7 +44,7 @@ p {
 }
 
 h1 {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 600;
   color: var(--primary);
   text-align: center;
@@ -109,7 +109,7 @@ td:first-child {
 
 .btn {
   width: 100%;
-  padding: 14px;
+  padding: 10px;
   background: var(--accent);
   color: rgb(255, 255, 255);
   border: none;
@@ -118,7 +118,7 @@ td:first-child {
   font-size: medium;
   cursor: pointer;
   transition: 0.2s;
-  margin-bottom:15px;
+  margin-bottom:12px;
 }
 
 .btn:hover {
@@ -281,31 +281,20 @@ input[type="checkbox"] {
 }
 
 .bienvenida-card .descripcion {
-  line-height: 1.6;
+  line-height: 1.5;
   max-width: 340px;
-  margin: 0 auto 24px;
-}
-
-.btn-comenzar {
-  height: 50px;
-
-  border-radius: 12px;
-
-  font-size: 18px;
-
-  letter-spacing: 0.2px;
-
-  font-weight: 700;
+  /*margin: 0 auto 20px;*/
+  font-size: 15px;
 }
 
 .logo-bienvenida {
-  width: 170px;
-  margin-top: 4px;
-  margin-bottom: 20px;
+  width: 160px;
+  margin-top: 0px;
+  margin-bottom: 16px;
 }
 
 .titulo-bienvenida {
-  font-size: 24px;
+  font-size: 20px;
   line-height: 1.15;
 
   font-weight: 650;
@@ -313,7 +302,7 @@ input[type="checkbox"] {
   letter-spacing: -0.4px;
 
   max-width: 280px;
-  margin: 0 auto 18px;
+  margin: 0 auto 0px;
 }
 
 input:focus,
@@ -450,7 +439,6 @@ textarea:focus {
   }
 }
 .subtitulo-encuestas{
-  margin-bottom:20px;
   color: var(--primary);
   font-size:1.2rem;
 }
