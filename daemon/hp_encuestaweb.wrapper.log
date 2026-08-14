@@ -1,0 +1,6 @@
+2026-08-14 15:32:28 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=10240 C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js --file C:\appmovil\EncuestasHP\express-server.js --scriptoptions= --log "HP_EncuestaWeb wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-08-14 15:32:29 - Started 13332
+2026-08-14 15:34:23 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=10240 C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js --file C:\appmovil\EncuestasHP\express-server.js --scriptoptions= --log "HP_EncuestaWeb wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-08-14 15:34:24 - Started 4172
+2026-08-14 15:34:41 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=10240 C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js --file C:\appmovil\EncuestasHP\express-server.js --scriptoptions= --log "HP_EncuestaWeb wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-08-14 15:34:41 - Started 9224
