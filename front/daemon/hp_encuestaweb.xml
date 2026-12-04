@@ -1,16 +1,16 @@
 <service>
-	<id>encuestafront.exe</id>
-	<name>EncuestaFront</name>
+	<id>hp_encuestaweb.exe</id>
+	<name>HP_EncuestaWeb</name>
 	<description>Servidor de frontend de Encuestas.</description>
 	<executable>C:\Program Files\nodejs\node.exe</executable>
 	<argument>--harmony</argument>
 	<argument>--max_old_space_size=10240</argument>
 	<argument>C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js</argument>
 	<argument>--file</argument>
-	<argument>C:\appmovil\EncuestasHP\express-server.js</argument>
+	<argument>C:\appmovil\EncuestasHP\front\express-server.js</argument>
 	<argument>--scriptoptions=</argument>
 	<argument>--log</argument>
-	<argument>EncuestaFront wrapper</argument>
+	<argument>HP_EncuestaWeb wrapper</argument>
 	<argument>--grow</argument>
 	<argument>0.25</argument>
 	<argument>--wait</argument>

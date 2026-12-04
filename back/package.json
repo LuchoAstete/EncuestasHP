@@ -4,9 +4,14 @@
   "description": "",
   "main": "index.js",
   "type": "module",
-  "scripts": {
-    "dev": "nodemon index.js",
-    "start": "node index.js"
+   "scripts": {
+    "start": "nodemon --watch src --exec babel-node index.js",
+    "build": "babel src --out-dir dist && npm run copy-template && npm run copy-json",
+    "copy-template": "cpy \"src/templates/**/*\" dist/templates --parents",
+    "copy-json": "cpy \"src/**/*.json\" dist --parents",
+    "postinstall": "playwright install chromium",
+    "prod": "node index.js --harmony",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",

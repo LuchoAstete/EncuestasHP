@@ -1,2 +1,0 @@
-2026-08-14 15:06:16 - Starting C:\Program Files\nodejs\node.exe  --harmony --max_old_space_size=10240 C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js --file C:\appmovil\EncuestasHP\express-server.js --scriptoptions= --log "EncuestaFront wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
-2026-08-14 15:06:16 - Started 124

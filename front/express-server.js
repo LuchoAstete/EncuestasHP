@@ -1,9 +1,16 @@
-// express-https-server.js
-const express = require("express");
-const path = require("path");
-const https = require("https");
-const fs = require("fs");
-require("dotenv").config();
+import express from "express";
+import path from "path";
+import https from "https";
+import fs from "fs";
+import { fileURLToPath } from "url";
+import dotenv from "dotenv";
+
+// Configurar dotenv
+dotenv.config();
+
+// Definir __dirname para ES Modules
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const app = express();
 
@@ -26,11 +33,12 @@ const sendAppOrMaintenance = (req, res) => {
 };
 
 console.log(process.env.SERVER_HTPPS);
+
 // Servir archivos estáticos de React
 app.use(express.static(buildPath));
 
-// Redirigir cualquier ruta al index.html de React o a mantenimiento mientras se genera el build.
-app.get("*", sendAppOrMaintenance);
+// Sintaxis compatible con Express 5 / path-to-regexp v8+
+app.get("/{*splat}", sendAppOrMaintenance);
 
 // Iniciar servidor HTTPS si está activado
 if (usarHttps) {
@@ -46,7 +54,7 @@ if (usarHttps) {
     console.log(`✅ Servidor HTTPS iniciado en https://localhost:${port}`);
   });
 } else {
-  // Como respaldo, podrías también levantar en HTTP si quisieras
+  // Como respaldo, levantar en HTTP
   app.listen(port, () => {
     console.log(`⚠️ Servidor HTTP iniciado en http://localhost:${port}`);
   });
