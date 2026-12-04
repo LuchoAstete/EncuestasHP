@@ -1,0 +1,36 @@
+<service>
+	<id>hp_encuestaweb.exe</id>
+	<name>HP_EncuestaWeb</name>
+	<description>Servidor de frontend de Encuestas.</description>
+	<executable>C:\Program Files\nodejs\node.exe</executable>
+	<argument>--harmony</argument>
+	<argument>--max_old_space_size=10240</argument>
+	<argument>C:\appmovil\EncuestasHP\front\node_modules\node-windows\lib\wrapper.js</argument>
+	<argument>--file</argument>
+	<argument>C:\appmovil\EncuestasHP\front\express-server.js</argument>
+	<argument>--scriptoptions=</argument>
+	<argument>--log</argument>
+	<argument>HP_EncuestaWeb wrapper</argument>
+	<argument>--grow</argument>
+	<argument>0.25</argument>
+	<argument>--wait</argument>
+	<argument>1</argument>
+	<argument>--maxrestarts</argument>
+	<argument>3</argument>
+	<argument>--abortonerror</argument>
+	<argument>n</argument>
+	<argument>--stopparentfirst</argument>
+	<argument>undefined</argument>
+	<logmode>rotate</logmode>
+	<stoptimeout>30sec</stoptimeout>
+	<env name="PORT" value="56569"/>
+	<env name="VITE_HTTPS" value="true"/>
+	<env name="VITE_HTTPS_KEY" value="C:\appmovil\EncuestasHP\front\https\hpmedical.key"/>
+	<env name="VITE_HTTPS_CERT" value="C:\appmovil\EncuestasHP\front\https\STAR_hpmedical_com_bo.crt"/>
+	<serviceaccount>
+		<domain>SSC-APP360-V</domain>
+		<user>LocalSystem</user>
+		<password></password>
+	</serviceaccount>
+	<workingdirectory>C:\appmovil\EncuestasHP\front</workingdirectory>
+</service>
