@@ -120,12 +120,26 @@ const Pregunta = ({
 
       {pregunta.tipo === "matrix" && (
         <>
-          <table>
+          <table className="tabla-matrix">
             <thead>
+              {/* Fila de apoyo visual en los extremos */}
+              <tr className="matrix-escala-guia">
+                <th></th>
+                <th colSpan={2} className="guia-min">
+                  Muy insatisfecho
+                </th>
+                <th></th>
+                <th colSpan={2} className="guia-max">
+                  Muy satisfecho
+                </th>
+              </tr>
+              {/* Fila original con los números */}
               <tr>
                 <th>Aspecto</th>
                 {[1, 2, 3, 4, 5].map((n) => (
-                  <th key={n}>{n}</th>
+                  <th key={n} className="col-numero">
+                    {n}
+                  </th>
                 ))}
               </tr>
             </thead>
@@ -161,6 +175,7 @@ const Pregunta = ({
               })}
             </tbody>
           </table>
+
           {errores[pregunta.cdPregunta] && (
             <p className="error-text">{errores[pregunta.cdPregunta]}</p>
           )}

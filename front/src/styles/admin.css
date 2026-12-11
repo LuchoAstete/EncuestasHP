@@ -98,3 +98,37 @@
     border-radius: 10px;
     font-size: 16px;
   }
+
+
+  .selector-label {
+  font-size: 0.85rem;
+}
+
+.react-select__control {
+  min-height: 32px !important;
+  height: 32px !important;
+  font-size: 0.85rem !important;
+}
+
+.react-select__value-container {
+  height: 32px;
+  padding: 0 8px !important;
+}
+
+.react-select__input-container {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.react-select__indicators {
+  height: 32px;
+}
+
+.react-select__dropdown-indicator {
+  padding: 4px !important;
+}
+
+.react-select__option {
+  font-size: 0.85rem !important;
+  padding: 6px 10px !important;
+}

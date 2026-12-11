@@ -30,6 +30,7 @@ export default function Sucursales({ sucursal, setSucursal }) {
       <label className="selector-label">Selecciona una sucursal</label>
 
       <Select
+        classNamePrefix="react-select"
         options={opciones}
         placeholder="Seleccione una sucursal"
         value={opciones.find((o) => o.value === sucursal)}

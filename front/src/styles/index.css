@@ -37,21 +37,21 @@ p {
 .header-encuesta {
   text-align: center;
 
-  padding-bottom: 30px;
+  padding-bottom: 15px;
   margin-bottom: 30px;
 
   border-bottom: 1px solid #d9dee5;
 }
 
 h1 {
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 600;
   color: var(--primary);
   text-align: center;
 }
 
 h3 {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--text);
 }
@@ -115,7 +115,7 @@ td:first-child {
   border: none;
   border-radius: 6px;
   font-weight: 600;
-  font-size: medium;
+  font-size: small;
   cursor: pointer;
   transition: 0.2s;
   margin-bottom:12px;
@@ -212,6 +212,39 @@ input[type="checkbox"] {
   th,
   td {
     padding: 6px;
+  }
+}
+
+/* Asegura que las 5 columnas numéricas tengan exactamente el mismo ancho */
+.tabla-matrix .col-numero {
+  width: 55px;
+  text-align: center;
+}
+
+.matrix-escala-guia th {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #475569;
+  padding-bottom: 4px;
+  border-bottom: none;
+  line-height: 1.2;
+}
+
+.matrix-escala-guia .guia-min {
+  text-align: left;
+}
+
+.matrix-escala-guia .guia-max {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .tabla-matrix .col-numero {
+    width: 36px;
+  }
+
+  .matrix-escala-guia th {
+    font-size: 0.68rem;
   }
 }
 
